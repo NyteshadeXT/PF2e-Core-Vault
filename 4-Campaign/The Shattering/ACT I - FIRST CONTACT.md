@@ -40,8 +40,6 @@ adventure_level: 5th to 7th
 > **Status** | `VIEW[{adventure_status}]` |
 > **Adventure Level** | `VIEW[{adventure_level}]` |
 
-# **`=this.file.name`**
-
 > [!metadata|quests]- Quests
 > ```dataview
 > TABLE without id file.link AS "Name", join(aliases, ", ") AS Aliases, quicknote AS Notes, status AS Status
@@ -51,7 +49,6 @@ adventure_level: 5th to 7th
 > ```
 
 # Act 1 - The Hollow Beneath the Canopy
-
 The frontier settlements of **Springrun** and **Castlemere** have each begun noticing unsettling changes within the **Prismatic Canopy**. Wildlife behaves unpredictably, crystal formations spread into once-familiar trails, experienced Seekers disappear without explanation, and strange phenomena are becoming increasingly common in the forest's deepest reaches.
 
 Unable to determine the cause, both settlements seek capable adventurers willing to venture into the increasingly dangerous wilderness and uncover the source of these disturbances.
@@ -1993,31 +1990,17 @@ This encounter uses the **Reading the Archway** Victory Point challenge. Charact
 ### Crossing the Threshold
 
 > [!note]+ Read Aloud  
-> The massive stone doors yield with surprising ease. They open without groaning hinges or grinding stone.
+> The massive stone doors yield with surprising ease. They open without groaning hinges or grinding stone. Instead... they move almost silently.
 > 
-> Instead... they move almost silently.
+> Beyond the doorway is no corridor. No chamber. No glimpse of what lies within. The opening is filled completely by a perfectly smooth curtain of crimson light, its surface as still as polished glass. It casts no shadows, gives off no warmth, and reveals nothing beyond itself. For a long moment... nothing happens. The forest behind you remains quiet. The archway waits.
 > 
-> Beyond the doorway is no corridor. No chamber. No glimpse of what lies within.
+> The instant the first of you reaches forward and crosses the threshold... the world you know disappears. 
 > 
-> The opening is filled completely by a perfectly smooth curtain of crimson light, its surface as still as polished glass. It casts no shadows, gives off no warmth, and reveals nothing beyond itself.
-> 
-> For a long moment... nothing happens. The forest behind you remains quiet. The archway waits.
-> 
-> The instant the first of you reaches forward and crosses the threshold... the world you know disappears.
-> 
-> There is no sensation of falling. No flash of light. No rush of magic. For the briefest heartbeat there seems to be nothing at all.
-> 
-> Then, you feel it. Not on your skin or in your mind.  Somewhere deeper. Like the unmistakable sensation of another living creature turning its attention toward you.
-> 
-> Not hostile but also, not welcoming. Simply...
+> There is no sensation of falling. No flash of light. No rush of magic. For the briefest heartbeat there seems to be nothing at all. Then, you feel it. Not on your skin or in your mind.  Somewhere deeper. Like the unmistakable sensation of another living creature turning its attention toward you. Not hostile but also, not welcoming. Simply...
 > 
 > **aware.**
 > 
-> Ahead, beneath an unfamiliar sky...
-> 
-> somewhere impossibly distant...
-> 
-> something stirs.
+> Ahead, beneath an unfamiliar sky... somewhere impossibly distant... something stirs.
 > 
 > You cannot hear words or see a face. Yet every instinct tells you the same impossible truth.
 > 

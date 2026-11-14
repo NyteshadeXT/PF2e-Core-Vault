@@ -17,5 +17,6 @@
     "statblock-side-by-side",
     "pf2estatblock extension"
   ],
-  "baseFontSize": 15
+  "baseFontSize": 15,
+  "showRibbon": true
 }
