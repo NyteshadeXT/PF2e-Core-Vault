@@ -7,10 +7,10 @@ cssclasses:
   - h-line
   - pf2e-item-base
 notetype: pf2e-item
-name: "midday-lantern-(lesser)"
+name: "midday-lantern-lesser"
 aliases: "Midday Lantern (Lesser)"
 source: "Pathfinder #172: Secrets of the Temple-City"
-pg: ""
+pg: "76"
 rarity: "Uncommon"
 trait01: "light"
 trait02: "magical"
@@ -41,10 +41,10 @@ description: "This hooded lantern is made from brilliant, reinforced gold engrav
   The blast has the effects of 2nd-rank [[Spells/Blazing Bolt|Blazing Bolt]] using
   a spell attack roll of +14, with its effect determined by the number of actions
   you used to activate the lantern."
-powerTitle1:
-actionEconomy1:
-type1:
-frequency1:
+powerTitle1: "Effect"
+actionEconomy1: "`pf2:1` to `pf2:3`"
+type1: "([[envision]], [[Interact]])"
+frequency1: once per day
 trigger1:
 mechanics1:
 powerTitle2:
