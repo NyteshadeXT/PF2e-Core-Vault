@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-Campaign/The Shattering/ACT I - FIRST CONTACT.md",
-                "mode": "source",
+                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ACT I - FIRST CONTACT"
+              "title": "A Gathering of Winds"
             }
           },
           {
@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-Rules/Character Building/Equipment/M/midday-lantern-(major).md",
+                "file": "3-Rules/Character Building/Equipment/M/mirror-ball-snare.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "midday-lantern-(major)"
+              "title": "mirror-ball-snare"
             }
           },
           {
@@ -67,18 +67,15 @@
             "id": "569da1aeb62db071",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "1-GM Toolkit/Chimeracrafting.md",
-                "mode": "source",
-                "source": true
+                "file": "zz-Attachments/image-4.png"
               },
-              "icon": "lucide-file",
-              "title": "Chimeracrafting"
+              "icon": "lucide-image",
+              "title": "image-4"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -286,49 +283,49 @@
       "hexmaker:Hexmaker: open hex map": false
     }
   },
-  "active": "ce95e50fbaca5484",
+  "active": "455ce7cd3b86378a",
   "lastOpenFiles": [
-    "3-Rules/Character Building/Equipment/M/midday-lantern-(moderate).md",
-    "3-Rules/Character Building/Equipment/M/midday-lantern-lesser.md",
-    "3-Rules/Character Building/Equipment/M/midday-lantern-greater.md",
-    "3-Rules/Character Building/Equipment/M/metuaks-pendant.md",
-    "3-Rules/Character Building/Equipment/M/merchants-guile.md",
-    "3-Rules/Character Building/Equipment/M/marvelous-medicines.md",
-    "3-Rules/Character Building/Equipment/M/manacles-of-persuasion.md",
-    "3-Rules/Character Building/Equipment/M/majordomo-torc.md",
-    "3-Rules/Character Building/Equipment/M/magnetic-shot-moderate.md",
-    "3-Rules/Character Building/Equipment/M/magic-wand-1st-rank-spell.md",
-    "3-Rules/Character Building/Equipment/M/mages-hat-greater.md",
-    "3-Rules/Character Building/Equipment/M/madcap-top.md",
-    "3-Rules/Character Building/Equipment/M/Mace.md",
-    "3-Rules/Character Building/Equipment/L/lyrakien-staff-major.md",
-    "3-Rules/Character Building/Equipment/L/lambent-perfume.md",
-    "3-Rules/Character Building/Equipment/K/kilted-breastplate.md",
-    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
-    "4-Campaign/The Shattering/ACT I - FIRST CONTACT.md",
-    "5-World/Factions/Ironvein Prospecting Company.md",
-    "4-Campaign/Age of Worms/The Champions Belt.md",
+    "zz-Attachments/image.png",
+    "zz-Attachments/image-5.png",
+    "zz-Attachments/image-4.png",
+    "zz-Attachments/image-3.png",
+    "zz-Attachments/image-2.png",
+    "1-GM Toolkit/Chimeracrafting.md",
+    "zz-Attachments/image-1.png",
+    "Untitled.md",
     "4-Campaign/Age of Worms/A Gathering of Winds.md",
+    "4-Campaign/Age of Worms/The Spire of Long Shadows.md",
+    "4-Campaign/The Shattering/ACT I - FIRST CONTACT.md",
+    "3-Rules/Character Building/Equipment/M/mirror-ball-snare.md",
+    "3-Rules/Character Building/Equipment/M/mirror.md",
+    "zz-Templates/Markdown/Insert Item.md",
+    "3-Rules/Character Building/Equipment/M/miraculous-paintbrush.md",
+    "3-Rules/Character Building/Equipment/M/miogimos-mask.md",
+    "3-Rules/Character Building/Equipment/M/mindsponge.md",
+    "3-Rules/Character Building/Equipment/M/minotaur-chair.md",
+    "3-Rules/Character Building/Equipment/A/adamantine-echo.md",
+    "3-Rules/Character Building/Equipment/M/minds-light-circlet.md",
+    "3-Rules/Character Building/Equipment/M/mindrender-baton.md",
+    "3-Rules/Character Building/Equipment/M/mindmurk-oil.md",
+    "3-Rules/Character Building/Equipment/M/mindfog-mist.md",
+    "3-Rules/Character Building/Equipment/M/mikazuki.md",
+    "3-Rules/Character Building/Equipment/M/midnight-milk-pure.md",
+    "3-Rules/Character Building/Equipment/M/midday-lantern-moderate.md",
+    "3-Rules/Character Building/Equipment/M/mindlock-shot.md",
+    "3-Rules/Character Building/Equipment/M/mindlance.md",
+    "3-Rules/Character Building/Equipment/M/mind-swap-potion.md",
+    "3-Rules/Character Building/Equipment/M/midnight-milk-refined.md",
+    "3-Rules/Character Building/Equipment/M/midnight-milk-experimental.md",
     "zz-Attachments/Aetheria Fracta Intro.png",
     "zz-Attachments/aetheric-syphon-damaged.png",
     "zz-Attachments/aetheric-furnace.png",
-    "1-GM Toolkit/Chimeracrafting.md",
-    "3-Rules/Bestiaries/Adventure Paths/Kingmaker/C/Catspaw Marauders.md",
-    "5-World/NPCs/Springrun/Talandra Bael.md",
-    "5-World/NPCs/Springrun/Edrik Hollowmere.md",
-    "4-Campaign/Potential Future Campaigns.md",
     "3-Rules/Character Building/Vehicles",
     "3-Rules/Character Building/New folder",
     "3-Rules/New folder",
     "3-Rules/Armies",
     "zz-Attachments/multicolored-icons/multicolored-icons/anchor.png",
     "zz-Attachments/multicolored-icons/multicolored-icons/badlands.png",
-    "zz-Attachments/windrose_objects/dungeon_door.svg",
-    "zz-Attachments/rot-lords-ring.png",
-    "zz-Attachments/gravetide.png",
-    "zz-Attachments/gravekeeper-bow.png",
     "3-Rules/Character Building/Equipment/W/Obsidian.lnk",
-    "zz-Attachments/levithans-prism.png",
     "3-Rules/Character Building/Equipment/Homebrew/I",
     "3-Rules/Character Building/Equipment/Homebrew/H",
     "ZoomMap/SecondScreen/map-64-screen.markers.json",

@@ -244,7 +244,7 @@ The second trap is linked to the tiny holes in the walls and the small basins al
 > [!note]+ Read Aloud
 > This long hall contains a twin set of pillars, leading to a large set of doors at the far end. These are columns made of large marble blocks shaped like drums; not all have aged quite the same, so their colors vary from gray to white to tan.
 
-Trap: This hall is little more than a dead end and a trap against chaotic intruders. The doors at the far end are false and open onto a blank stone wall marked with the arrow symbol of Law. If a chaotically aligned creature steps within five feet of a pillar, it immediately topples down onto that character. Opening the false doors at the north end of the hall cause all of the pillars to col- lapse, potentially affecting everyone in the room.
+**Trap:** This hall is little more than a dead end and a trap against chaotic intruders. The doors at the far end are false and open onto a blank stone wall marked with the arrow symbol of Law. If a chaotically aligned creature steps within five feet of a pillar, it immediately topples down onto that character. Opening the false doors at the north end of the hall cause all of the pillars to collapse, potentially affecting everyone in the room.
 
 > [!danger]- Trap
 > ![[falling-pillar-trap|Falling Pillar Trap]]

@@ -10,7 +10,7 @@ notetype: pf2e-item
 name: "mindfog-mist"
 aliases: "Mindfog Mist"
 source: "Pathfinder GM Core"
-pg: ""
+pg: "250"
 rarity: ""
 trait01: "alchemical"
 trait02: "consumable"
@@ -29,13 +29,8 @@ invest:
 usage: "held in one hand"
 license: "ORC"
 identify:
-description: "Mindfog mist can be used to undermine spellcasters, as its effect on
-  a victim's mental faculties are swift and powerful.  * * *  **Activate** `pf2:1`
-  (manipulate)  **Saving Throw** DC 35 Fortitude check  **Onset** 1 round  **Maximum
-  Duration** 6 rounds  **Stage 1** [[Conditions/Stupefied|Stupefied 2]] (1 round)\
-  \  **Stage 2** [[Conditions/Confused|Confused]] and [[Conditions/Stupefied|Stupefied
-  3]] (1 round)  **Stage 3** [[Conditions/Confused|Confused]] and [[Conditions/Stupefied|Stupefied
-  4]] (1 round)"
+activate: "`pf2:1` [[manipulate]]"
+description: "Mindfog mist can be used to undermine spellcasters, as its effect on a victim's mental faculties are swift and powerful.\n\n**Saving Throw** DC 35 Fortitude check  **Onset** 1 round  **Maximum Duration** 6 rounds  **Stage 1** [[Stupefied|Stupefied 2]] (1 round) **Stage 2** [[Confused]] and [[Stupefied|Stupefied 3]] (1 round)  **Stage 3** [[Confused]] and [[Stupefied|Stupefied 4]] (1 round)"
 powerTitle1:
 actionEconomy1:
 type1:
@@ -83,3 +78,7 @@ conditionImmunity:
 weaponBase:
 armorBase:
 ---
+
+```meta-bind-embed
+[[Item Card Template]]
+```

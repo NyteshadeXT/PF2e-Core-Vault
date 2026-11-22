@@ -7,13 +7,13 @@ cssclasses:
   - h-line
   - pf2e-item-base
 notetype: pf2e-item
-name: "minotaur-chair"
-aliases: "Minotaur Chair"
-source: "Pathfinder Lost Omens The Grand Bazaar"
-pg: ""
-rarity: ""
-trait01: "magical"
-trait02: ""
+name: "midday-lantern-moderate"
+aliases: "Midday Lantern (Moderate)"
+source: "Pathfinder #172: Secrets of the Temple-City"
+pg: "76"
+rarity: "Uncommon"
+trait01: "light"
+trait02: "magical"
 trait03: ""
 trait04: ""
 trait05: ""
@@ -21,31 +21,21 @@ trait06: ""
 trait07: ""
 trait08: ""
 image: zz-Attachments/assets/imageplaceholder.png
-level: 9
-weight: 4
-value: "600"
+level: 10
+weight: L
+value: "850"
 subvalue: "gp"
 invest:
-usage: "worn"
+usage: "held in one hand"
 license: "ORC"
 identify:
-description: "A _minotaur chair_ is a traveler's chair with chair storage, _impulse
-  control_, and _+1 striking wounding wheel spikes_. The wheel spikes can have runes
-  upgraded, transferred, or added as normal. The chair magically stores the kinetic
-  energy from movement throughout the day, allowing you to expend it to make a powerful
-  rushing charge.  * * *  **Activate** `pf2:2` Interact  **Frequency** once per hour\
-  \  * * *  **Effect** You rush forward with the wheelchair in a powerful charge,
-  bowling through foes who stand in the way. Stride in a straight line, moving through
-  enemies' spaces and making an attack with the wheel spikes against every foe in
-  the line. If the foe is [[Conditions/Prone|Prone]], the following effects apply:
-  the attack gains a +1 circumstance bonus to damage per weapon damage die, and the
-  wounding rune deals 1d12 bleed on a hit (or 3d6 bleed on a critical hit)."
-powerTitle1:
-actionEconomy1:
-type1:
-frequency1:
+description: "This hooded lantern is made from brilliant, reinforced gold engraved with the image of the sun high in the sky. The lantern uses oil, as a standard lantern, except that any light the lantern emits is magical and similar to sunlight. The lantern doesn't emit dim light, instead only emitting bright light to its normal radius (20 feet for typical lights when using oil). This bright light is close enough to sunlight to open temple doors that require sunlight or similar light, but it doesn't shine direct sunlight, so it doesn't trigger effects such as a vampire's sunlight weakness."
+powerTitle1: "Effect"
+actionEconomy1: "`pf2:1` to `pf2:3`"
+type1: "([[envision]], [[Interact]])"
+frequency1: once per day
 trigger1:
-mechanics1:
+mechanics1: "You raise the lantern and unleash a blast of powerful sunlight. The blast has the effects of 4th-rank [[Blazing Bolt]] using a spell attack roll of +20, with its effect determined by the number of actions you used to activate the lantern."
 powerTitle2:
 actionEconomy2:
 type2:
@@ -87,3 +77,7 @@ conditionImmunity:
 weaponBase:
 armorBase:
 ---
+
+```meta-bind-embed
+[[Item Card Template]]
+```
