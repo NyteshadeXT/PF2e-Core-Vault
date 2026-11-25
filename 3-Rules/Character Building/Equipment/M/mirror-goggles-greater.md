@@ -7,10 +7,10 @@ cssclasses:
   - h-line
   - pf2e-item-base
 notetype: pf2e-item
-name: "mirror-goggles-(moderate)"
-aliases: "Mirror Goggles (Moderate)"
+name: "mirror-goggles-greater"
+aliases: "Mirror Goggles (Greater)"
 source: "Pathfinder Treasure Vault"
-pg: ""
+pg: "147"
 rarity: ""
 trait01: "invested"
 trait02: "magical"
@@ -21,28 +21,21 @@ trait06: ""
 trait07: ""
 trait08: ""
 image: zz-Attachments/assets/imageplaceholder.png
-level: 11
+level: 18
 weight:
-value: "1200"
+value: "19000"
 subvalue: "gp"
 invest:
 usage: "worneyepiece"
 license: "ORC"
 identify:
-description: "These goggles feature highly reflective lenses. While wearing the goggles,
-  you gain a +2 item bonus to visual Perception checks and to saving throws against
-  visual effects.  **Activate** `pf2:r` Interact  **Trigger** A creature within 60
-  feet targets you with a visual effect  * * *  **Effect** You turn your head to reflect
-  aspects of the triggering effect back at its creator. The creature must attempt
-  a DC 30 Fortitude check save as it becomes disoriented by this reflection. On a
-  failure, the creature is [[Conditions/Sickened|Sickened 1]] ([[Conditions/Sickened|Sickened
-  2]] on a critical failure). The creature is temporarily immune for 1 hour."
-powerTitle1:
-actionEconomy1:
-type1:
+description: "These goggles feature highly reflective lenses. While wearing the goggles, you gain a +3 item bonus to visual [[Skills#Perception|Perception]] checks and to saving throws against visual effects."
+powerTitle1: "Effect"
+actionEconomy1: "`pf2:r`"
+type1: "([[Interact]])"
 frequency1:
-trigger1:
-mechanics1:
+trigger1: "A creature within 60 feet targets you with a visual effect"
+mechanics1: "You turn your head to reflect aspects of the triggering effect back at its creator. The creature must attempt a DC 40 Fortitude check save as it becomes disoriented by this reflection. On a failure, the creature is [[Sickened|Sickened 1]] ([[Sickened|Sickened 2]] on a critical failure). The creature is temporarily immune for 1 hour."
 powerTitle2:
 actionEconomy2:
 type2:
@@ -84,3 +77,7 @@ conditionImmunity:
 weaponBase:
 armorBase:
 ---
+
+```meta-bind-embed
+[[Item Card Template]]
+```

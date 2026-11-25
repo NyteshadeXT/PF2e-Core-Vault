@@ -8,10 +8,10 @@ Status: Not Started
 Player: Jody
 pronounced:
 Class: Barbarian
-level: 5
-hp: 97
-ac: 22
-modifier: 11
+level: 6
+hp: 114
+ac: 23
+modifier: 12
 Ancestry: Orc
 gender: Male
 age: Young Adult

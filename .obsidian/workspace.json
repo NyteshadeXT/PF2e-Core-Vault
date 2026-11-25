@@ -13,12 +13,29 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
+                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "A Gathering of Winds"
+              "title": "ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9)"
+            }
+          },
+          {
+            "id": "1e273e7a07fc0393",
+            "type": "leaf",
+            "dimension": 25,
+            "state": {
+              "type": "ttrpg-tools-screen-controller",
+              "state": {
+                "payload": {
+                  "kind": "image",
+                  "source": "app://3cbd9990e244d35546765a288ff5d2cfa10f/C:/Users/kkroe/Documents/Obsidian/PF2e-Core-Vault/zz-Attachments/aetheric-furnace.png?1794678722610",
+                  "filePath": "zz-Attachments/aetheric-furnace.png"
+                }
+              },
+              "icon": "layout-dashboard",
+              "title": "Player screen controller"
             }
           },
           {
@@ -27,12 +44,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
-                "mode": "source",
+                "file": "2-Party/Shattering/Tubs.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9)"
+              "title": "Tubs"
             }
           },
           {
@@ -41,12 +58,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-Rules/Character Building/Equipment/M/mirror-ball-snare.md",
+                "file": "3-Rules/Character Building/Equipment/M/missive-mint.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "mirror-ball-snare"
+              "title": "missive-mint"
             }
           },
           {
@@ -61,18 +78,6 @@
               },
               "icon": "lucide-file",
               "title": "Insert Item"
-            }
-          },
-          {
-            "id": "569da1aeb62db071",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "zz-Attachments/image-4.png"
-              },
-              "icon": "lucide-image",
-              "title": "image-4"
             }
           }
         ]
@@ -240,7 +245,7 @@
             "state": {
               "type": "initiative-tracker-creature-view",
               "state": {
-                "creatureId": "ID_cafaebe95b68",
+                "creatureId": "ID_0abb7af95a4b",
                 "creatureName": "Ilthane the Black"
               },
               "icon": "initiative-tracker-creature-view",
@@ -251,13 +256,11 @@
       }
     ],
     "direction": "horizontal",
-    "width": 493.5,
-    "collapsed": true
+    "width": 493.5
   },
   "left-ribbon": {
     "hiddenItems": {
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
-      "pexels-banner:🚩 Pixel Banner Menu": false,
       "templater-obsidian:Templater": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -285,6 +288,24 @@
   },
   "active": "455ce7cd3b86378a",
   "lastOpenFiles": [
+    "2-Party/Shattering/Tubs.md",
+    "2-Party/Shattering/Jaina BeautyNoodles.md",
+    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
+    "2-Party/Shattering/Skarr.md",
+    "2-Party/Shattering/The Shattering Dashboard.md",
+    "4-Campaign/Age of Worms/A Gathering of Winds.md",
+    "2-Party/Shattering/Xevious.md",
+    "3-Rules/Character Building/Equipment/M/missive-mint.md",
+    "3-Rules/Character Building/Equipment/M/misleading.md",
+    "zz-Templates/Markdown/Insert Item.md",
+    "3-Rules/Character Building/Equipment/M/misdirecting-haversack.md",
+    "3-Rules/Character Building/Equipment/M/mirror-robe.md",
+    "3-Rules/Character Building/Equipment/M/mirror-of-sorshen.md",
+    "3-Rules/Character Building/Equipment/M/mirror-of-sleeping-vigil.md",
+    "3-Rules/Character Building/Equipment/M/mirror-goggles-moderate.md",
+    "3-Rules/Character Building/Equipment/M/mirror-goggles-lesser.md",
+    "3-Rules/Character Building/Equipment/M/mirror-goggles-greater.md",
+    "3-Rules/Character Building/Equipment/M/mirror-ball-snare.md",
     "zz-Attachments/image.png",
     "zz-Attachments/image-5.png",
     "zz-Attachments/image-4.png",
@@ -293,29 +314,12 @@
     "1-GM Toolkit/Chimeracrafting.md",
     "zz-Attachments/image-1.png",
     "Untitled.md",
-    "4-Campaign/Age of Worms/A Gathering of Winds.md",
     "4-Campaign/Age of Worms/The Spire of Long Shadows.md",
     "4-Campaign/The Shattering/ACT I - FIRST CONTACT.md",
-    "3-Rules/Character Building/Equipment/M/mirror-ball-snare.md",
     "3-Rules/Character Building/Equipment/M/mirror.md",
-    "zz-Templates/Markdown/Insert Item.md",
     "3-Rules/Character Building/Equipment/M/miraculous-paintbrush.md",
     "3-Rules/Character Building/Equipment/M/miogimos-mask.md",
     "3-Rules/Character Building/Equipment/M/mindsponge.md",
-    "3-Rules/Character Building/Equipment/M/minotaur-chair.md",
-    "3-Rules/Character Building/Equipment/A/adamantine-echo.md",
-    "3-Rules/Character Building/Equipment/M/minds-light-circlet.md",
-    "3-Rules/Character Building/Equipment/M/mindrender-baton.md",
-    "3-Rules/Character Building/Equipment/M/mindmurk-oil.md",
-    "3-Rules/Character Building/Equipment/M/mindfog-mist.md",
-    "3-Rules/Character Building/Equipment/M/mikazuki.md",
-    "3-Rules/Character Building/Equipment/M/midnight-milk-pure.md",
-    "3-Rules/Character Building/Equipment/M/midday-lantern-moderate.md",
-    "3-Rules/Character Building/Equipment/M/mindlock-shot.md",
-    "3-Rules/Character Building/Equipment/M/mindlance.md",
-    "3-Rules/Character Building/Equipment/M/mind-swap-potion.md",
-    "3-Rules/Character Building/Equipment/M/midnight-milk-refined.md",
-    "3-Rules/Character Building/Equipment/M/midnight-milk-experimental.md",
     "zz-Attachments/Aetheria Fracta Intro.png",
     "zz-Attachments/aetheric-syphon-damaged.png",
     "zz-Attachments/aetheric-furnace.png",
@@ -324,7 +328,6 @@
     "3-Rules/New folder",
     "3-Rules/Armies",
     "zz-Attachments/multicolored-icons/multicolored-icons/anchor.png",
-    "zz-Attachments/multicolored-icons/multicolored-icons/badlands.png",
     "3-Rules/Character Building/Equipment/W/Obsidian.lnk",
     "3-Rules/Character Building/Equipment/Homebrew/I",
     "3-Rules/Character Building/Equipment/Homebrew/H",

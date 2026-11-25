@@ -8,10 +8,10 @@ Status: Not Started
 Player: Kev
 pronounced:
 Class: Kineticist
-level: 5
-hp: 75
-ac: 24
-modifier: 8
+level: 6
+hp: 88
+ac: 25
+modifier: 10
 Ancestry: Minotaur
 gender: Male
 age: Adult

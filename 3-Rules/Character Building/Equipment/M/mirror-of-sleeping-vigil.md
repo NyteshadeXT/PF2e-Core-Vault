@@ -10,7 +10,7 @@ notetype: pf2e-item
 name: "mirror-of-sleeping-vigil"
 aliases: "Mirror of Sleeping Vigil"
 source: "Pathfinder Lost Omens The Grand Bazaar"
-pg: ""
+pg: "111"
 rarity: "Uncommon"
 trait01: "illusion"
 trait02: "invested"
@@ -29,14 +29,7 @@ invest:
 usage: "worn"
 license: "ORC"
 identify:
-description: "This jeweled mirror grants you gain greater control over your dreaming
-  self. While invested, you can watch over your sleeping body from the Dreamlands,
-  letting you see your own body and a 5-foot emanation around you, though you can't
-  hear, smell, or use other senses from your dreaming self. You do not take the -4
-  status penalty to visual Perception checks in that area or gain the [[Conditions/Blinded|Blinded]]
-  condition from being [[Conditions/Unconscious|Unconscious]] against creatures in
-  that area. As long as you fell asleep voluntarily and not from a sleep effect, you
-  can automatically wake up from sleep if there is visible activity around you."
+description: "This jeweled mirror grants you gain greater control over your dreaming self. While invested, you can watch over your sleeping body from the Dreamlands, letting you see your own body and a 5-foot emanation around you, though you can't hear, smell, or use other senses from your dreaming self. You do not take the -4 status penalty to visual [[Skills#Perception|Perception]] checks in that area or gain the [[Blinded]] condition from being [[Unconscious]] against creatures in that area. As long as you fell asleep voluntarily and not from a sleep effect, you can automatically wake up from sleep if there is visible activity around you."
 powerTitle1:
 actionEconomy1:
 type1:
@@ -84,3 +77,7 @@ conditionImmunity:
 weaponBase:
 armorBase:
 ---
+
+```meta-bind-embed
+[[Item Card Template]]
+```

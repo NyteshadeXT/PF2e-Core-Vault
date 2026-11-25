@@ -8,10 +8,10 @@ Status: Not Started
 Player: Steve
 pronounced:
 Class: Psychic
-level: 5
-hp: 36
-ac: 20
-modifier: 8
+level: 6
+hp: 42
+ac: 21
+modifier: 9
 Ancestry: Elf
 gender: Male
 age: Young Adult

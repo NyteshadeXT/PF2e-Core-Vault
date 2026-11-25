@@ -10,7 +10,7 @@ notetype: pf2e-item
 name: "mirror-ball-snare"
 aliases: "Mirror-Ball Snare"
 source: "Pathfinder Lost Omens The Grand Bazaar"
-pg: ""
+pg: "26"
 rarity: "Uncommon"
 trait01: "consumable"
 trait02: "mechanical"
@@ -29,12 +29,7 @@ invest:
 usage: "held in one hand"
 license: "ORC"
 identify:
-description: "A mixture of metal shavings and flash powder inside this small, mirrored
-  sphere ignites when disturbed, causing the ball to flash and spin. When a creature
-  enters the square, the ball pops into the air, and all creatures within 10 feet
-  who can see the mirror ball must succeed at a DC 22 Fortitude check save or become
-  [[Conditions/Dazzled|Dazzled]] for 1 round. On a critical failure, affected creatures
-  are instead dazzled for 1 minute."
+description: "A mixture of metal shavings and flash powder inside this small, mirrored sphere ignites when disturbed, causing the ball to flash and spin. When a creature enters the square, the ball pops into the air, and all creatures within 10 feet who can see the mirror ball must succeed at a DC 22 Fortitude check save or become [[Dazzled]] for 1 round. On a critical failure, affected creatures are instead dazzled for 1 minute."
 powerTitle1:
 actionEconomy1:
 type1:
@@ -82,3 +77,7 @@ conditionImmunity:
 weaponBase:
 armorBase:
 ---
+
+```meta-bind-embed
+[[Item Card Template]]
+```

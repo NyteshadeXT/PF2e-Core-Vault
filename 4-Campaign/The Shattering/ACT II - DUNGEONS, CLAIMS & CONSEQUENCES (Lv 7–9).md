@@ -116,8 +116,8 @@ At the start of the encounter, place the following foes on the map:
  - 1: [[Captain Of The Guard-Weak]]
 
 ```encounter
-name: EncounterName
-party: PartyName
+name: Saftey of the Frontier
+party: The Shattering
 creatures:
  - 1: [[Watchmage, Orren Pell]]
  - 1: [[Watch Officer, Brannic Vale]]

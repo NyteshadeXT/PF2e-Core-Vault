@@ -8,10 +8,10 @@ Status: Not Started
 Player: Bob
 pronounced:
 Class: Bard
-level: 5
-hp: 46
-ac: 22
-modifier: 12
+level: 6
+hp: 50
+ac: 23
+modifier: 13
 Ancestry: Sprite
 gender: Female
 age: Adult
