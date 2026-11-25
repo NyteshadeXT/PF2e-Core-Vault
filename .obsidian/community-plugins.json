@@ -12,7 +12,6 @@
   "obsidian-view-mode-by-frontmatter",
   "helpmate",
   "obsidian-icon-folder",
-  "initiative-tracker",
   "obsidian-kanban",
   "obsidian-leaflet-plugin",
   "markdown-attributes",
@@ -31,5 +30,6 @@
   "pf2e-statblocks",
   "inline-properties",
   "fantasy-content-generator",
-  "hexmaker"
+  "hexmaker",
+  "pf2e-initiative-tracker"
 ]

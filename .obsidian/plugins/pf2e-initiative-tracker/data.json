@@ -1,0 +1,532 @@
+{
+  "players": [],
+  "parties": [
+    {
+      "name": "The Shattering",
+      "players": [
+        "Jaina BeautyNoodles",
+        "Skarr",
+        "Tubs",
+        "Xevious"
+      ]
+    },
+    {
+      "name": "Age of Worms",
+      "players": []
+    }
+  ],
+  "defaultParty": null,
+  "statuses": [
+    {
+      "id": "Blinded",
+      "name": "Blinded",
+      "description": ""
+    },
+    {
+      "id": "Broken",
+      "name": "Broken",
+      "description": ""
+    },
+    {
+      "id": "Clumsy",
+      "name": "Clumsy",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Concealed",
+      "name": "Concealed",
+      "description": ""
+    },
+    {
+      "id": "Confused",
+      "name": "Confused",
+      "description": ""
+    },
+    {
+      "id": "Controlled",
+      "name": "Controlled",
+      "description": ""
+    },
+    {
+      "id": "Dazzled",
+      "name": "Dazzled",
+      "description": ""
+    },
+    {
+      "id": "Deafened",
+      "name": "Deafened",
+      "description": ""
+    },
+    {
+      "id": "Doomed",
+      "name": "Doomed",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Drained",
+      "name": "Drained",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Dying",
+      "name": "Dying",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Encumbered",
+      "name": "Encumbered",
+      "description": ""
+    },
+    {
+      "id": "Enfeebled",
+      "name": "Enfeebled",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Fascinated",
+      "name": "Fascinated",
+      "description": ""
+    },
+    {
+      "id": "Fatigued",
+      "name": "Fatigued",
+      "description": ""
+    },
+    {
+      "id": "Fleeing",
+      "name": "Fleeing",
+      "description": ""
+    },
+    {
+      "id": "Friendly",
+      "name": "Friendly",
+      "description": ""
+    },
+    {
+      "id": "Frightened",
+      "name": "Frightened",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Grabbed",
+      "name": "Grabbed",
+      "description": ""
+    },
+    {
+      "id": "Helpful",
+      "name": "Helpful",
+      "description": ""
+    },
+    {
+      "id": "Hidden",
+      "name": "Hidden",
+      "description": ""
+    },
+    {
+      "id": "Hostile",
+      "name": "Hostile",
+      "description": ""
+    },
+    {
+      "id": "Immobilized",
+      "name": "Immobilized",
+      "description": ""
+    },
+    {
+      "id": "Indifferent",
+      "name": "Indifferent",
+      "description": ""
+    },
+    {
+      "id": "Invisible",
+      "name": "Invisible",
+      "description": ""
+    },
+    {
+      "id": "Observed",
+      "name": "Observed",
+      "description": ""
+    },
+    {
+      "id": "Off-Guard",
+      "name": "Off-Guard",
+      "description": ""
+    },
+    {
+      "id": "Paralyzed",
+      "name": "Paralyzed",
+      "description": ""
+    },
+    {
+      "id": "Persistent Damage",
+      "name": "Persistent Damage",
+      "description": ""
+    },
+    {
+      "id": "Petrified",
+      "name": "Petrified",
+      "description": ""
+    },
+    {
+      "id": "Prone",
+      "name": "Prone",
+      "description": ""
+    },
+    {
+      "id": "Quickened",
+      "name": "Quickened",
+      "description": ""
+    },
+    {
+      "id": "Restrained",
+      "name": "Restrained",
+      "description": ""
+    },
+    {
+      "id": "Sickened",
+      "name": "Sickened",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Slowed",
+      "name": "Slowed",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Stunned",
+      "name": "Stunned",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Stupefied",
+      "name": "Stupefied",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Unconscious",
+      "name": "Unconscious",
+      "description": ""
+    },
+    {
+      "id": "Undetected",
+      "name": "Undetected",
+      "description": ""
+    },
+    {
+      "id": "Unfriendly",
+      "name": "Unfriendly",
+      "description": ""
+    },
+    {
+      "id": "Unnoticed",
+      "name": "Unnoticed",
+      "description": ""
+    },
+    {
+      "id": "Wounded",
+      "name": "Wounded",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    }
+  ],
+  "unconsciousId": "Unconscious",
+  "version": [
+    0,
+    1,
+    16
+  ],
+  "canUseDiceRoll": false,
+  "preferStatblockLink": false,
+  "modifier": null,
+  "sync": true,
+  "playerMarker": "default",
+  "monsterMarker": "default",
+  "state": {
+    "creatures": [
+      {
+        "name": "Jaina BeautyNoodles",
+        "initiative": 10,
+        "static": false,
+        "modifier": 13,
+        "hp": 50,
+        "currentMaxHP": 50,
+        "ac": 23,
+        "currentAC": 23,
+        "note": "Jaina BeautyNoodles",
+        "path": "2-Party/Shattering/Jaina BeautyNoodles.md",
+        "id": "player-note:2-Party/Shattering/Jaina BeautyNoodles.md",
+        "currentHP": 50,
+        "tempHP": 0,
+        "status": [
+          {
+            "id": "Clumsy",
+            "name": "Clumsy",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 2,
+            "amount": 2
+          }
+        ],
+        "manualOrder": 5,
+        "number": 0,
+        "enabled": true,
+        "level": 6,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Skarr",
+        "initiative": 30,
+        "static": false,
+        "modifier": 12,
+        "hp": 114,
+        "currentMaxHP": 114,
+        "ac": 23,
+        "currentAC": 23,
+        "note": "Skarr",
+        "path": "2-Party/Shattering/Skarr.md",
+        "id": "player-note:2-Party/Shattering/Skarr.md",
+        "currentHP": 114,
+        "tempHP": 9,
+        "status": [],
+        "manualOrder": 1,
+        "number": 0,
+        "enabled": true,
+        "level": 6,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Tubs",
+        "initiative": 28,
+        "static": false,
+        "modifier": 10,
+        "hp": 88,
+        "currentMaxHP": 88,
+        "ac": 25,
+        "currentAC": 25,
+        "note": "Tubs",
+        "path": "2-Party/Shattering/Tubs.md",
+        "id": "player-note:2-Party/Shattering/Tubs.md",
+        "currentHP": 43,
+        "tempHP": 0,
+        "status": [
+          {
+            "id": "Dazzled",
+            "name": "Dazzled",
+            "description": "",
+            "hasAmount": false
+          },
+          {
+            "id": "Drained",
+            "name": "Drained",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 1,
+            "amount": 1
+          }
+        ],
+        "manualOrder": 2,
+        "number": 0,
+        "enabled": true,
+        "level": 6,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Xevious",
+        "initiative": 19,
+        "static": false,
+        "modifier": 9,
+        "hp": 42,
+        "currentMaxHP": 42,
+        "ac": 21,
+        "currentAC": 21,
+        "note": "Xevious",
+        "path": "2-Party/Shattering/Xevious.md",
+        "id": "player-note:2-Party/Shattering/Xevious.md",
+        "currentHP": 3,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": 4,
+        "number": 0,
+        "enabled": true,
+        "level": 6,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Watchmage",
+        "display": "Orren Pell",
+        "initiative": 33,
+        "static": false,
+        "modifier": 15,
+        "hp": 70,
+        "currentMaxHP": 70,
+        "ac": 21,
+        "currentAC": 21,
+        "path": "3-Rules/Bestiaries/NPC Core/W/Watchmage.md",
+        "id": "ID_2b9a29182aab",
+        "currentHP": 25,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "number": 0,
+        "enabled": true,
+        "level": 5,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Watch Officer",
+        "display": "Brannic Vale",
+        "initiative": 21,
+        "static": false,
+        "modifier": 8,
+        "hp": 45,
+        "currentMaxHP": 45,
+        "ac": 20,
+        "currentAC": 20,
+        "path": "3-Rules/Bestiaries/Rulebooks/NPC Gallery/W/Watch Officer.md",
+        "id": "ID_99dbe83888b9",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [
+          {
+            "id": "Dying",
+            "name": "Dying",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 1,
+            "amount": 1
+          },
+          {
+            "id": "Unconscious",
+            "name": "Unconscious",
+            "description": ""
+          },
+          {
+            "id": "Prone",
+            "name": "Prone",
+            "description": ""
+          }
+        ],
+        "manualOrder": null,
+        "number": 0,
+        "enabled": true,
+        "level": 3,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Tracker",
+        "display": "Tessa Reed",
+        "initiative": 21,
+        "static": false,
+        "modifier": 12,
+        "hp": 40,
+        "currentMaxHP": 40,
+        "ac": 19,
+        "currentAC": 19,
+        "path": "3-Rules/Bestiaries/NPC Core/T/Tracker.md",
+        "id": "ID_aacb4aba485b",
+        "currentHP": 40,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "number": 0,
+        "enabled": true,
+        "level": 3,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Weak Captain Of The Guard",
+        "display": "Captain Veyra Holt",
+        "initiative": 34,
+        "static": false,
+        "modifier": 15,
+        "hp": 75,
+        "currentMaxHP": 75,
+        "ac": 22,
+        "currentAC": 22,
+        "path": "3-Rules/Bestiaries/NPC Core/C/Captain Of The Guard-Weak.md",
+        "id": "ID_9ac83a8b2b4a",
+        "currentHP": 36,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "number": 0,
+        "enabled": true,
+        "level": 5,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      }
+    ],
+    "state": false,
+    "name": "Saftey of the Frontier",
+    "round": 1,
+    "logFile": ""
+  },
+  "condense": false,
+  "clamp": true,
+  "autoKnockout": true,
+  "beginnerTips": true,
+  "displayDifficulty": true,
+  "encounters": {},
+  "warnedAboutImports": false,
+  "openState": {
+    "battle": true,
+    "party": true,
+    "status": true,
+    "plugin": true,
+    "player": true,
+    "builder": true
+  },
+  "hpOverflow": "ignore",
+  "additiveTemp": false,
+  "logging": false,
+  "logFolder": "/",
+  "useLegacy": false,
+  "diplayPlayerHPValues": true,
+  "builder": {
+    "showParty": true,
+    "showXP": true,
+    "sidebarIcon": true
+  },
+  "rollPlayerInitiatives": 0,
+  "autoStatus": false
+}

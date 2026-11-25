@@ -22,23 +22,6 @@
             }
           },
           {
-            "id": "1e273e7a07fc0393",
-            "type": "leaf",
-            "dimension": 25,
-            "state": {
-              "type": "ttrpg-tools-screen-controller",
-              "state": {
-                "payload": {
-                  "kind": "image",
-                  "source": "app://3cbd9990e244d35546765a288ff5d2cfa10f/C:/Users/kkroe/Documents/Obsidian/PF2e-Core-Vault/zz-Attachments/aetheric-furnace.png?1794678722610",
-                  "filePath": "zz-Attachments/aetheric-furnace.png"
-                }
-              },
-              "icon": "layout-dashboard",
-              "title": "Player screen controller"
-            }
-          },
-          {
             "id": "1bfdb293577e8084",
             "type": "leaf",
             "state": {
@@ -148,6 +131,7 @@
       {
         "id": "5ec103416f7ceb25",
         "type": "tabs",
+        "dimension": 55.24425287356321,
         "children": [
           {
             "id": "b78a4713ad7ba3b3",
@@ -203,13 +187,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3-Rules/Character Building/Equipment/D/distracting-carapace.md",
+                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of distracting-carapace"
+              "title": "Outline"
             }
           },
           {
@@ -223,30 +207,31 @@
             }
           },
           {
-            "id": "3037111778f5e453",
+            "id": "aff73098cddaf755",
             "type": "leaf",
             "state": {
-              "type": "initiative-tracker-view",
+              "type": "pf2e-initiative-tracker-view",
               "state": {},
               "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
+              "title": "PF2e Initiative Tracker"
             }
           }
         ],
         "currentTab": 5
       },
       {
-        "id": "7056bf245d422789",
+        "id": "95a44d213d8b8831",
         "type": "tabs",
+        "dimension": 44.75574712643678,
         "children": [
           {
-            "id": "b12722382b33e99a",
+            "id": "5d413dbc1c4e241e",
             "type": "leaf",
             "state": {
-              "type": "initiative-tracker-creature-view",
+              "type": "pf2e-initiative-tracker-creature-view",
               "state": {
-                "creatureId": "ID_0abb7af95a4b",
-                "creatureName": "Ilthane the Black"
+                "creatureId": "ID_9ac83a8b2b4a",
+                "creatureName": "Weak Captain Of The Guard"
               },
               "icon": "initiative-tracker-creature-view",
               "title": "Combatant"
@@ -256,7 +241,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 493.5
+    "width": 547.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -274,7 +259,6 @@
       "obsidian42-brat:BRAT": false,
       "obsidian-custom-frames:Open Obsidian Forum": false,
       "helpmate:HelpMate": false,
-      "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "obsidian-kanban:Create new board": false,
       "ttrpg-tools-time:Open TTRPG Tools - Time": false,
       "ttrpg-tools-time:Open TTRPG Tools - Time: day view": false,
@@ -283,21 +267,36 @@
       "ttrpg-tools-time:Open TTRPG Tools - Time: Timeline": false,
       "ttrpg-tools-time:Open TTRPG Tools - Time: Timeline filters": false,
       "fantasy-content-generator:Open TTRPG Content Generator": false,
-      "hexmaker:Hexmaker: open hex map": false
+      "hexmaker:Hexmaker: open hex map": false,
+      "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
   "active": "455ce7cd3b86378a",
   "lastOpenFiles": [
-    "2-Party/Shattering/Tubs.md",
-    "2-Party/Shattering/Jaina BeautyNoodles.md",
+    "3-Rules/Bestiaries/NPC Core/C/Captain Of The Guard-Weak.md",
     "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
+    "2-Party/Shattering/Jaina BeautyNoodles.md",
+    "2-Party/Shattering/Tubs.md",
     "2-Party/Shattering/Skarr.md",
+    "2-Party/Shattering/Xevious.md",
+    "zz-Attachments/xevious.png",
+    "zz-Attachments/jaina.png",
+    "zz-Attachments/skarr.jpg",
+    "zz-Attachments/tubs.jpg",
+    "3-Rules/Bestiaries/Bestiary 1/A/Aasimar Redeemer.md",
+    "2-Party/Age of Worms/Gornak.md",
+    "2-Party/Age of Worms/Akiowen.md",
+    "zz-Attachments/Assets/CreaturePlaceholder.png",
+    "2-Party/Age of Worms/Haight Enashberry.md",
+    "2-Party/Age of Worms/Jayden.md",
+    "2-Party/Age of Worms/Jerrykk.md",
+    "2-Party/Age of Worms/Zamosshe.md",
+    "3-Rules/Bestiaries/Adventure Paths/Kingmaker/D/Darivan.md",
+    "zz-Templates/Markdown/Insert Item.md",
     "2-Party/Shattering/The Shattering Dashboard.md",
     "4-Campaign/Age of Worms/A Gathering of Winds.md",
-    "2-Party/Shattering/Xevious.md",
     "3-Rules/Character Building/Equipment/M/missive-mint.md",
     "3-Rules/Character Building/Equipment/M/misleading.md",
-    "zz-Templates/Markdown/Insert Item.md",
     "3-Rules/Character Building/Equipment/M/misdirecting-haversack.md",
     "3-Rules/Character Building/Equipment/M/mirror-robe.md",
     "3-Rules/Character Building/Equipment/M/mirror-of-sorshen.md",
@@ -305,29 +304,15 @@
     "3-Rules/Character Building/Equipment/M/mirror-goggles-moderate.md",
     "3-Rules/Character Building/Equipment/M/mirror-goggles-lesser.md",
     "3-Rules/Character Building/Equipment/M/mirror-goggles-greater.md",
-    "3-Rules/Character Building/Equipment/M/mirror-ball-snare.md",
     "zz-Attachments/image.png",
     "zz-Attachments/image-5.png",
     "zz-Attachments/image-4.png",
     "zz-Attachments/image-3.png",
     "zz-Attachments/image-2.png",
-    "1-GM Toolkit/Chimeracrafting.md",
-    "zz-Attachments/image-1.png",
-    "Untitled.md",
-    "4-Campaign/Age of Worms/The Spire of Long Shadows.md",
-    "4-Campaign/The Shattering/ACT I - FIRST CONTACT.md",
-    "3-Rules/Character Building/Equipment/M/mirror.md",
-    "3-Rules/Character Building/Equipment/M/miraculous-paintbrush.md",
-    "3-Rules/Character Building/Equipment/M/miogimos-mask.md",
-    "3-Rules/Character Building/Equipment/M/mindsponge.md",
-    "zz-Attachments/Aetheria Fracta Intro.png",
-    "zz-Attachments/aetheric-syphon-damaged.png",
-    "zz-Attachments/aetheric-furnace.png",
     "3-Rules/Character Building/Vehicles",
     "3-Rules/Character Building/New folder",
     "3-Rules/New folder",
     "3-Rules/Armies",
-    "zz-Attachments/multicolored-icons/multicolored-icons/anchor.png",
     "3-Rules/Character Building/Equipment/W/Obsidian.lnk",
     "3-Rules/Character Building/Equipment/Homebrew/I",
     "3-Rules/Character Building/Equipment/Homebrew/H",

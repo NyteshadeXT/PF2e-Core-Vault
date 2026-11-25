@@ -4,6 +4,7 @@ tags:
   - "#Character"
   - "#Player"
 art: zz-Attachments/Haight.webp
+status: Active
 Player: Oxmeat
 pronounced: Hay-eight
 Class: Champion

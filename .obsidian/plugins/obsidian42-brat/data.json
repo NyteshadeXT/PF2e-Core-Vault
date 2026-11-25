@@ -1,8 +1,14 @@
 {
   "pluginList": [
+    "NyteshadeXT/pf2e-initiative-tracker",
     "MostTornBrain/monster-mash"
   ],
-  "pluginSubListFrozenVersion": [],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "NyteshadeXT/pf2e-initiative-tracker",
+      "version": ""
+    }
+  ],
   "themesList": [],
   "updateAtStartup": false,
   "updateThemesAtStartup": false,

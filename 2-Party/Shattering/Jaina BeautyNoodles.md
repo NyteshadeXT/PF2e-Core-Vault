@@ -3,8 +3,8 @@ noteType: Player
 tags:
   - "#Character"
   - "#Player"
-art: zz-Attachments/assets/imageplaceholder.png
-Status: Not Started
+art: zz-Attachments/jaina.png
+status: Active
 Player: Bob
 pronounced:
 Class: Bard

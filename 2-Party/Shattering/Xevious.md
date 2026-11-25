@@ -3,8 +3,8 @@ noteType: Player
 tags:
   - "#Character"
   - "#Player"
-art: zz-Attachments/assets/imageplaceholder.png
-Status: Not Started
+art: zz-Attachments/xevious.png
+status: Active
 Player: Steve
 pronounced:
 Class: Psychic

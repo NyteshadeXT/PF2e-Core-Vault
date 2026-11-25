@@ -3,8 +3,8 @@ noteType: Player
 tags:
   - "#Character"
   - "#Player"
-art: zz-Attachments/assets/imageplaceholder.png
-Status: Not Started
+art: zz-Attachments/tubs.jpg
+status: Active
 Player: Kev
 pronounced:
 Class: Kineticist

@@ -122,7 +122,7 @@ creatures:
  - 1: [[Watchmage, Orren Pell]]
  - 1: [[Watch Officer, Brannic Vale]]
  - 1: [[Tracker, Tessa Reed]]
- - 1: [[Captain Of The Guard-Weak, Captain Veyra Holt]]
+ - 1: [[Weak Captain Of The Guard, Captain Veyra Holt]]
 ```
 
 #### Tactics
