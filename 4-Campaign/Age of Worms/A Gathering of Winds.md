@@ -263,7 +263,7 @@ The second trap is linked to the tiny holes in the walls and the small basins al
 
 At the start of the encounter, place the following foes on the map: 
  - 1: [[3-Rules/Bestiaries/Monster Core/E/Elemental Inferno|Elemental Inferno]]
- - 1: [[Sootsoldiers]]
+ - 1: [[salamander-noble|Salamandar Noble]]
 
 A noble salamander and his fire elemental servant have been bound here by ancient elemental vows to serve the Wind Dukes as tomb guardians. The current guardian is Antyress Redpike of Coalchester, and he is bored by his duty and by the lack of visitors. He remains in this room unless he hears the sound of combat or traps being triggered nearby, in which case he begrudgingly slithers out to investigate.
 
@@ -276,7 +276,7 @@ name: Earl of Coalchester
 party: Age of Worms
 creatures:
   - 1: [[Elemental Inferno, Smoughed]]
-  - 1: [[Sootsoldiers, Antyress Redpike]]
+  - 1: [[Salamandar Noble, Antyress Redpike]]
 ```
 
 #### Tactics

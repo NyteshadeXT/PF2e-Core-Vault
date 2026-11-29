@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
-                "mode": "preview",
+                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9)"
+              "title": "A Gathering of Winds"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Party/Shattering/Tubs.md",
+                "file": "3-Rules/Bestiaries/Homebrew/S/salamander-noble.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Tubs"
+              "title": "salamander-noble"
             }
           },
           {
@@ -241,7 +241,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 547.5
+    "width": 547.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -273,12 +274,18 @@
   },
   "active": "455ce7cd3b86378a",
   "lastOpenFiles": [
-    "3-Rules/Bestiaries/NPC Core/C/Captain Of The Guard-Weak.md",
-    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
-    "2-Party/Shattering/Jaina BeautyNoodles.md",
+    "3-Rules/Bestiaries/Homebrew/S/salamander-noble.md",
+    "3-Rules/Bestiaries/Homebrew/S/shard-slave.md",
+    "4-Campaign/Age of Worms/A Gathering of Winds.md",
+    "zz-Attachments/salamander.png",
+    "3-Rules/Bestiaries/Homebrew/W/wind-warrior-advanced.md",
     "2-Party/Shattering/Tubs.md",
-    "2-Party/Shattering/Skarr.md",
+    "zz-Templates/Markdown/Insert Item.md",
+    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
     "2-Party/Shattering/Xevious.md",
+    "2-Party/Shattering/Skarr.md",
+    "2-Party/Shattering/Jaina BeautyNoodles.md",
+    "3-Rules/Bestiaries/NPC Core/C/Captain Of The Guard-Weak.md",
     "zz-Attachments/xevious.png",
     "zz-Attachments/jaina.png",
     "zz-Attachments/skarr.jpg",
@@ -292,19 +299,12 @@
     "2-Party/Age of Worms/Jerrykk.md",
     "2-Party/Age of Worms/Zamosshe.md",
     "3-Rules/Bestiaries/Adventure Paths/Kingmaker/D/Darivan.md",
-    "zz-Templates/Markdown/Insert Item.md",
     "2-Party/Shattering/The Shattering Dashboard.md",
-    "4-Campaign/Age of Worms/A Gathering of Winds.md",
     "3-Rules/Character Building/Equipment/M/missive-mint.md",
     "3-Rules/Character Building/Equipment/M/misleading.md",
     "3-Rules/Character Building/Equipment/M/misdirecting-haversack.md",
     "3-Rules/Character Building/Equipment/M/mirror-robe.md",
     "3-Rules/Character Building/Equipment/M/mirror-of-sorshen.md",
-    "3-Rules/Character Building/Equipment/M/mirror-of-sleeping-vigil.md",
-    "3-Rules/Character Building/Equipment/M/mirror-goggles-moderate.md",
-    "3-Rules/Character Building/Equipment/M/mirror-goggles-lesser.md",
-    "3-Rules/Character Building/Equipment/M/mirror-goggles-greater.md",
-    "zz-Attachments/image.png",
     "zz-Attachments/image-5.png",
     "zz-Attachments/image-4.png",
     "zz-Attachments/image-3.png",
