@@ -1,9 +1,14 @@
 {
   "pluginList": [
+    "NyteshadeXT/pf2e-bestiary-blocks",
     "NyteshadeXT/pf2e-initiative-tracker",
     "MostTornBrain/monster-mash"
   ],
   "pluginSubListFrozenVersion": [
+    {
+      "repo": "NyteshadeXT/pf2e-bestiary-blocks",
+      "version": ""
+    },
     {
       "repo": "NyteshadeXT/pf2e-initiative-tracker",
       "version": ""

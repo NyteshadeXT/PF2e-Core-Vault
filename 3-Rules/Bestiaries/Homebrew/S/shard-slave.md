@@ -45,7 +45,7 @@ abilities_bot:
     desc: "The Shard Slave is able to make two Dominating Tendril attacks per round at it's base attack bonus.  Penalties for the third attack apply as normal."
     
   - name: "Shard Burst"
-    desc: "⬺ ([[Mental]]);  All enemies within 20 feet of the Shard Slave must succeed at a DC 21 Fortitude save or suffer 2d8+3 (2d8+3) force damage and be pushed 15 feet away."
+    desc: "⬺ ([[Mental]]);  All enemies within 20 feet of the Shard Slave must succeed at a DC 21 Fortitude save or suffer 2d8+3 force damage and be pushed 15 feet away."
 
 speed: fly 25 feet
 
@@ -60,7 +60,7 @@ health:
 
 attacks:
   - name: Melee
-    desc: "⬻ dominating Tendril +12 ([[occult]]); __Damage__ 1d8+1 (1d8+1) mental and 5 ongoing mental damage DC 15 Fortitude save ends"
+    desc: "⬻ dominating Tendril +12 ([[occult]]); __Damage__ 1d8+1 mental and 5 ongoing mental damage DC 15 Fortitude save ends"
 
 sourcebook: "Homebrew"
 ```

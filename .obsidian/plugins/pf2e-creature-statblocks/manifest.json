@@ -1,0 +1,9 @@
+{
+  "id": "pf2e-statblocks",
+  "name": "PF2e Statblocks",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render Pathfinder 2e creature and hazard statblocks from PF2e Exporter and vault notes.",
+  "author": "NyteshadeXT",
+  "isDesktopOnly": false
+}

@@ -13,42 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
+                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9)"
-            }
-          },
-          {
-            "id": "a5e71a25638c18d1",
-            "type": "leaf",
-            "dimension": 20,
-            "state": {
-              "type": "ttrpg-tools-screen-controller",
-              "state": {
-                "payload": {
-                  "kind": "note",
-                  "path": "3-Rules/Character Building/Equipment/Harvest Compendium Equipment/D/drake-hide.md"
-                }
-              },
-              "icon": "layout-dashboard",
-              "title": "Player screen controller"
-            }
-          },
-          {
-            "id": "d2566308dda327bc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "5-World/NPCs/Springrun/Iven Rusk.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Iven Rusk"
+              "title": "A Gathering of Winds"
             }
           },
           {
@@ -57,26 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-Rules/Bestiaries/Homebrew/S/salamander-noble.md",
+                "file": "3-Rules/Bestiaries/Homebrew/R/relief-golom.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "salamander-noble"
-            }
-          },
-          {
-            "id": "ce95e50fbaca5484",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-Rules/Character Building/Equipment/M/missive-mint.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "missive-mint"
+              "title": "relief-golom"
             }
           },
           {
@@ -93,7 +49,8 @@
               "title": "Insert Item"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -152,7 +109,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 404.33434295654297
+    "width": 415.28881072998047
   },
   "right": {
     "id": "26b1eddbde47d447",
@@ -161,7 +118,6 @@
       {
         "id": "5ec103416f7ceb25",
         "type": "tabs",
-        "dimension": 55.24425287356321,
         "children": [
           {
             "id": "b78a4713ad7ba3b3",
@@ -169,7 +125,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1-GM Toolkit/Idea Book/Windrose Map Test.md",
+                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -179,7 +135,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Windrose Map Test"
+              "title": "Backlinks"
             }
           },
           {
@@ -188,12 +144,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1-GM Toolkit/Idea Book/Windrose Map Test.md",
+                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Windrose Map Test"
+              "title": "Outgoing links"
             }
           },
           {
@@ -217,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
+                "file": "3-Rules/Bestiaries/Homebrew/R/relief-golom.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -227,44 +183,30 @@
             }
           },
           {
-            "id": "e8e88064a950bf91",
+            "id": "3ff684ed77103a6d",
             "type": "leaf",
             "state": {
-              "type": "DICE_ROLLER_VIEW",
+              "type": "pf2e-bestiary-search",
               "state": {},
-              "icon": "dices",
-              "title": "Dice Tray"
+              "icon": "skull",
+              "title": "PF2e Bestiary"
             }
-          },
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "3aa24351698a53b5",
+        "type": "tabs",
+        "children": [
           {
-            "id": "aff73098cddaf755",
+            "id": "5d111703476dfe28",
             "type": "leaf",
             "state": {
               "type": "pf2e-initiative-tracker-view",
               "state": {},
               "icon": "initiative-tracker",
               "title": "PF2e Initiative Tracker"
-            }
-          }
-        ],
-        "currentTab": 5
-      },
-      {
-        "id": "95a44d213d8b8831",
-        "type": "tabs",
-        "dimension": 44.75574712643678,
-        "children": [
-          {
-            "id": "5d413dbc1c4e241e",
-            "type": "leaf",
-            "state": {
-              "type": "pf2e-initiative-tracker-creature-view",
-              "state": {
-                "creatureId": "ID_5a8a1a4b3ad8",
-                "creatureName": "Jungle Drake"
-              },
-              "icon": "initiative-tracker-creature-view",
-              "title": "Combatant"
             }
           }
         ]
@@ -284,7 +226,6 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-5e-statblocks:Open Creature pane": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian42-brat:BRAT": false,
       "obsidian-custom-frames:Open Obsidian Forum": false,
@@ -301,64 +242,32 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "floating": {
-    "id": "4a245e44dd292c6c",
-    "type": "floating",
-    "children": [
-      {
-        "id": "ba90129d70f76c68",
-        "type": "window",
-        "children": [
-          {
-            "id": "8ba6c4c27adf5541",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "49df6dcf42c12a0f",
-                "type": "leaf",
-                "state": {
-                  "type": "pf2e-initiative-tracker-player-view",
-                  "state": {},
-                  "icon": "lucide-view",
-                  "title": "Player View"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 348,
-        "y": 127,
-        "width": 1025,
-        "height": 673,
-        "maximize": false,
-        "zoom": 0.5
-      }
-    ]
-  },
-  "active": "49df6dcf42c12a0f",
+  "active": "1bfdb293577e8084",
   "lastOpenFiles": [
-    "2-Party/Shattering/Skarr.md",
-    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
-    "3-Rules/Harvest Compendium/Harvest Compendium Journals/1. Harvest Compendium/Harvesting Creatures.md",
-    "3-Rules/Harvest Compendium/Harvest Compendium Journals/1. Harvest Compendium/Types of Loot.md",
-    "3-Rules/Harvest Compendium/Harvest Compendium Journals/1. Harvest Compendium/Handling the Loot.md",
-    "3-Rules/Harvest Compendium/Harvest Compendium Journals/2. Bestiary Creature Entries/D..md",
-    "5-World/NPCs/Springrun/Iven Rusk.md",
-    "3-Rules/Harvest Compendium/Harvest Compendium Actions/Harvest Creature.md",
-    "4-Campaign/The Shattering/ACT I - FIRST CONTACT.md",
-    "5-World/Regions/Prismatic Canopy.md",
-    "5-World/Points of Interest/Springrun/The Resonant Spire.md",
-    "zz-Templates/Markdown/Insert Item.md",
-    "3-Rules/Character Building/Equipment/M/missive-mint.md",
     "3-Rules/Bestiaries/Homebrew/S/salamander-noble.md",
-    "2-Party/Shattering/Jaina BeautyNoodles.md",
-    "4-Campaign/Age of Worms/A Gathering of Winds.md",
     "3-Rules/Bestiaries/Homebrew/S/shard-slave.md",
+    "4-Campaign/Age of Worms/A Gathering of Winds.md",
+    "3-Rules/Bestiaries/Homebrew/O/oculus-demon.md",
+    "3-Rules/Bestiaries/Homebrew/O/otyugh-elite.md",
+    "3-Rules/Bestiaries/Homebrew/G/ghoul-true.md",
+    "3-Rules/Bestiaries/Homebrew/B/blood-amniote.md",
+    "3-Rules/Bestiaries/Homebrew/B/bodyguard-lvl8.md",
+    "3-Rules/Bestiaries/Homebrew/B/bugbear-warrior.md",
+    "zz-Templates/Markdown/Insert Item.md",
+    "3-Rules/Hazards/P/poisonous-atmosphere-gw1.md",
+    "3-Rules/Hazards/P/planar-tear-lomm.md",
+    "3-Rules/Hazards/T/the-winder-aoe5.md",
+    "3-Rules/Hazards/T/toppling-furniture-botd.md",
+    "3-Rules/Hazards/A/abyss-warped-trees-qff2.md",
+    "3-Rules/Character Building/Equipment/M/missive-mint.md",
+    "2-Party/Shattering/Jaina.md",
+    "5-World/NPCs/Springrun/Iven Rusk.md",
     "zz-Attachments/salamander.png",
     "3-Rules/Bestiaries/Homebrew/W/wind-warrior-advanced.md",
     "2-Party/Shattering/Tubs.md",
+    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
     "2-Party/Shattering/Xevious.md",
+    "2-Party/Shattering/Skarr.md",
     "3-Rules/Bestiaries/NPC Core/C/Captain Of The Guard-Weak.md",
     "zz-Attachments/xevious.png",
     "zz-Attachments/jaina.png",
@@ -366,10 +275,7 @@
     "zz-Attachments/tubs.jpg",
     "3-Rules/Bestiaries/Bestiary 1/A/Aasimar Redeemer.md",
     "2-Party/Age of Worms/Gornak.md",
-    "2-Party/Age of Worms/Akiowen.md",
     "zz-Attachments/Assets/CreaturePlaceholder.png",
-    "2-Party/Age of Worms/Haight Enashberry.md",
-    "2-Party/Age of Worms/Jayden.md",
     "zz-Attachments/image-5.png",
     "zz-Attachments/image-4.png",
     "zz-Attachments/image-3.png",

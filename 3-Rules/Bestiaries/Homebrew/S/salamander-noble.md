@@ -64,11 +64,11 @@ health:
 
 attacks:
   - name: "Melee"
-    desc: "`pf2:1` Spear +23 (magical, reach 10 feet)\n__Damage__ (2d8+12) 2d8+12 piercing plus (2d6) 2d6 fire"
-  - name: "Melee."
-    desc: "`pf2:1` Tail +23 (reach 10 feet)\n__Damage__ (2d8+10) 2d8+10 bludgeoning plus (2d6) 2d6 fire and Grab"
+    desc: "`pf2:1` Spear +23 (magical, reach 10 feet)\n__Damage__ 2d8+12 piercing plus 2d6 fire"
+  - name: "Melee"
+    desc: "`pf2:1` Tail +23 (reach 10 feet)\n__Damage__ 2d8+10 bludgeoning plus 2d6 fire and Grab"
   - name: "Ranged "
-    desc: "`pf2:1` Spear +19 (magical, thrown 20 feet)\n__Damage__ (2d6+12) 2d6+12 piercing plus (2d6) 2d6 fire"
+    desc: "`pf2:1` Spear +19 (magical, thrown 20 feet)\n__Damage__ 2d6+12 piercing plus 2d6 fire"
 
 sourcebook: "Homebrew"
 ```

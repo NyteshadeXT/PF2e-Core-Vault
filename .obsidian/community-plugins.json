@@ -1,12 +1,8 @@
 [
-  "obsidian-5e-statblocks",
   "obsidian-admonition",
   "table-editor-obsidian",
   "obsidian42-brat",
-  "obsidian-charts",
-  "obsidian-chartsview-plugin",
   "obsidian-custom-frames",
-  "obsidian-dice-roller",
   "obsidian-excel-to-markdown-table",
   "folder-notes",
   "obsidian-view-mode-by-frontmatter",
@@ -27,9 +23,10 @@
   "image-converter",
   "ttrpg-tools-time",
   "js-engine",
-  "pf2e-statblocks",
   "inline-properties",
   "fantasy-content-generator",
   "hexmaker",
+  "pf2e-statblocks",
+  "pf2e-bestiary-blocks",
   "pf2e-initiative-tracker"
 ]
