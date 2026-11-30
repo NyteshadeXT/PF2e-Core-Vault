@@ -519,9 +519,6 @@ As the party approaches the familiar clearing containing the Dungeon entrance, t
 > 
 > Yet after everything you've seen along the journey, the isolation of this place feels strangely temporary. Somewhere beyond the trees, others are searching the wilderness. And sooner or later, someone else is bound to discover what you've already found.
 
-> [!warning]
-> **Advance players to 6th level!**
-
 ## Chapter 3: Return to the Dungeon
 **Chapter 3 takes place back in the Deep Wilds Dungeon.  Refer to the Confluence System vault for more information.**
 

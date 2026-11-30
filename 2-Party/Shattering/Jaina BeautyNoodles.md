@@ -9,7 +9,7 @@ Player: Bob
 pronounced:
 Class: Bard
 level: 6
-hp: 50
+hp: 54
 ac: 23
 modifier: 13
 Ancestry: Sprite

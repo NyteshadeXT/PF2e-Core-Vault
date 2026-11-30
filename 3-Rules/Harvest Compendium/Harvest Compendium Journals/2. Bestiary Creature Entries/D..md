@@ -903,10 +903,9 @@ tags:
 
 ### [[Monster Core/Jungle Drake|Jungle Drake]]
 
-  
-
-| 2d6 Bulk of [[raw-meat\|Raw Meat]] |
+| --- | 
 | --- |
+| 2d6 Bulk of [[raw-meat\|Raw Meat]] |
 | 1d2 Doses of [[Unprocessed Jungle Drake Venom\|Unprocessed Jungle Drake Venom]] |
 | 1d2 [[Reflecting Eyes\|Drake Eyes]] |
 | 2d4 [[Drake Teeth (Poison)\|Jungle Drake Teeth]] |
