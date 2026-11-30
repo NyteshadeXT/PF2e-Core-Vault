@@ -3,11 +3,13 @@ noteType: Player
 tags:
   - "#Character"
   - "#Player"
-art: zz-Attachments/xevious.png
-status: Active
+name: Xevious
 Player: Steve
 pronounced:
+art: zz-Attachments/xevious.png
 Class: Psychic
+status: Active
+whichParty: The Shattering
 level: 6
 hp: 42
 ac: 21
@@ -18,10 +20,19 @@ age: Young Adult
 Heritage: Seer Elf
 location:
   - "[[Prismatic Canopy]]"
-whichparty:
-  - "[[The Shattering Dashboard]]"
 condition: Healthy
+statblock-link: "[[2-Party/Shattering/Xevious#Combat Reference]]"
 ---
+
+## Combat Reference
+
+**Defenses** AC 10 · Fortitude 12 · Reflex 11 · Will 15  
+**Initiative** +3 · **Speed** 6 squares  
+**Senses** Perception +3
+
+**Signature Strike** Add the attack, target defense, damage, and effect.  
+**Reaction** Add the trigger and effect.  
+**Resources** List the pools or limited-use abilities you reference in play.
 
 > [!metadata|metadata]- Metadata 
 >> [!metadata|metadataoption]- System

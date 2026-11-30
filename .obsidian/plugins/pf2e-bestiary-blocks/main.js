@@ -1,6 +1,11 @@
 const { MarkdownRenderer, MarkdownRenderChild, ItemView, Plugin, parseYaml } = require("obsidian");
 
 const PF2_LAYOUT = /pathfinder\s*(?:2e|second edition)|\bpf\s*2e\b/i;
+const DUNGEON_LAYOUT = /^basic\s+dungeon\s+layout$/i;
+const DUNGEON_GROUPS = {
+    traits: "Traits", actions: "Actions", bonus_actions: "Bonus Actions",
+    reactions: "Reactions", legendary_actions: "Legendary Actions", spells: "Spells"
+};
 const NOTE_TYPE = new Map([["pf2eMonster", "Creature"], ["pf2eHazard", "Hazard"]]);
 const TRAIT_FIELD = /^(rare|trait)_?\d+$/i;
 const CREATURE_TYPES = new Set("aberration animal astral beast celestial construct dragon elemental ethereal fey fiend fungus giant humanoid monitor ooze plant spirit undead".split(" "));
@@ -39,7 +44,11 @@ function parseBlock(source) {
         /^([ \t]*(?:-[ \t]+)?[\w]+:[ \t]+)(!?\[\[[^\r\n]+?\]\]|!?\[[^\r\n\]]*\]\([^\r\n]+\))([ \t]*(?:#.*)?)$/gm,
         (_, prefix, value, suffix) => prefix + JSON.stringify(value) + suffix
     );
-    const data = parseYaml(input);
+    // Older Dungeon notes use a bare dash to mark an empty Languages field.
+    const yaml = /^layout:[ \t]*Basic[ \t]+Dungeon[ \t]+Layout[ \t]*(?:#.*)?\r?$/im.test(input)
+        ? input.replace(/^(languages:[ \t]+)-([ \t]*(?:#.*)?)(?=\r?$)/gim, '$1"-"$2')
+        : input;
+    const data = parseYaml(yaml);
     if (!mapping(data)) throw new Error("Expected a YAML mapping");
     return data;
 }
@@ -72,8 +81,13 @@ function isPF2(data, frontmatter = {}) {
         ("armorclass" in data && ("abilities_mid" in data || "abilityMods" in data)));
 }
 
+function isDungeon(data) {
+    return DUNGEON_LAYOUT.test(scalar(data.layout));
+}
+
 function normalize(data, frontmatter, fallbackName) {
     const name = scalar(data.name ?? frontmatter.name ?? frontmatter.title) || fallbackName;
+    if (isDungeon(data)) return { ...data, name, level: scalar(data.level ?? frontmatter.level) };
     const type = NOTE_TYPE.get(data.noteType) || NOTE_TYPE.get(frontmatter.noteType) ||
         (/^hazard\b/i.test(scalar(data.level)) ? "Hazard" : "Creature");
     const level = scalar(data.level ?? frontmatter.level);
@@ -132,6 +146,43 @@ function printBonuses(pairs, boldLabels = false) {
 
 function abilityEntries(value, name) {
     return entries(value, name).map(row => ({ ...row, ability: true }));
+}
+
+function dungeonRows(data) {
+    const detail = (name, value) => {
+        const desc = list(value);
+        return desc && !/^[-–—]$/.test(desc) ? [{ name, desc }] : [];
+    };
+    const values = pairs => pairs.flatMap(([name, value]) =>
+        scalar(value) ? [bold(name) + " " + scalar(value)] : []).join(", ");
+    const rows = {
+        overview: [
+            ...detail("Primary Essence", data.prim_essence),
+            ...detail("Secondary Essences", data.sec_essence),
+            ...detail("Associated Essences", data.assoc_essence),
+            ...detail("Senses", data.senses),
+            ...detail("Languages", data.languages),
+            ...detail("Skills", values(bonuses(data.skillsaves))),
+            ...detail("Ability Scores", Array.isArray(data.stats) &&
+                values(ATTRIBUTES.map((name, index) => [name, data.stats[index]]))),
+            ...detail("FAGE Stats", mapping(data.fage_stats) ? values(bonuses(data.fage_stats)) : data.fage_stats)
+        ],
+        defenses: [
+            ...detail("AC", data.ac),
+            ...detail("HP", data.hp),
+            ...detail("Saves", values(bonuses(data.saves))),
+            ...detail("Vulnerabilities", data.damage_vulnerabilities),
+            ...detail("Resistances", data.damage_resistances),
+            ...detail("Damage Immunities", data.damage_immunities),
+            ...detail("Condition Immunities", data.condition_immunities)
+        ],
+        movement: [...detail("Speed", data.speed), ...detail("Initiative", signed(data.modifier))]
+    };
+    for (const [field, title] of Object.entries(DUNGEON_GROUPS)) {
+        rows[field] = entries(data[field], field === "spells" ? "" : title)
+            .map(row => ({ ...row, dungeonDice: true }));
+    }
+    return rows;
 }
 
 function makeRows(data) {
@@ -258,6 +309,7 @@ function rowMarkdown({ name, desc }) {
 }
 
 const DICE_FORMULA = "(?:\\d*d\\d+|\\d+)(?:\\s*[+-]\\s*(?:\\d*d\\d+|\\d+))*";
+const DUNGEON_DICE = new RegExp("^dice:\\s*(" + DICE_FORMULA + ")(?:\\|[^\\r\\n]*)?$", "i");
 const DAMAGE_TYPES = "acid|bleed|bludgeoning|chaotic|cold|electricity|evil|fire|force|good|lawful|mental|negative|piercing|poison|positive|slashing|sonic|spirit|vitality|void";
 
 function damageRolls(text) {
@@ -349,7 +401,7 @@ function statblockRolls(text, name) {
 
 function addRollControls(el, row) {
     const name = row.name.replace(/[*_]/g, "").trim();
-    if (!row.ability && name && !/^(?:skills|melee|ranged|ac|fort(?:itude)?|ref(?:lex)?|will|saves?)\b/i.test(name)) return;
+    if (!row.dungeonDice && !row.ability && name && !/^(?:skills|melee|ranged|ac|fort(?:itude)?|ref(?:lex)?|will|saves?)\b/i.test(name)) return;
     const doc = el.ownerDocument;
     const walker = doc.createTreeWalker(el, 4);
     const nodes = [];
@@ -358,13 +410,19 @@ function addRollControls(el, row) {
         nodes.push({ node, start: text.length });
         text += node.data;
     }
-    const rolls = statblockRolls(text, name);
+    const inlineDice = row.dungeonDice ? nodes.flatMap(({ node }) => {
+        const code = node.parentElement.closest("code");
+        const formula = code?.textContent.trim().match(DUNGEON_DICE)?.[1];
+        if (!formula || !/d/i.test(formula) || code.closest("a, button, pre")) return [];
+        return [{ code, formula: formula.replace(/\s/g, "") }];
+    }) : [];
+    const rolls = row.dungeonDice ? [] : statblockRolls(text, name);
     const abilityDamage = row.ability && !rolls.some(roll => roll.label === "Roll damage")
         ? damageRolls(text) : [];
     const hasAbilityDamage = abilityDamage.some(({ formula }) => /d/i.test(formula));
     const standalone = row.ability
         ? standaloneAbilityRolls(text, hasAbilityDamage ? abilityDamage : damageRolls(text)) : [];
-    if (!rolls.length && !hasAbilityDamage && !standalone.length) return;
+    if (!rolls.length && !hasAbilityDamage && !standalone.length && !inlineDice.length) return;
     const output = el.createEl("output", { cls: "pf2-statblock__roll-result", attr: { "aria-live": "polite" } });
     const makeButton = roll => {
         const button = doc.createElement("button");
@@ -386,6 +444,10 @@ function addRollControls(el, row) {
         });
         return button;
     };
+    for (const { code, formula } of inlineDice) {
+        code.replaceWith(makeButton({ text: formula, label: "Roll dice", parts: [{ formula, type: "" }] }));
+    }
+    if (row.dungeonDice) return;
     const abilityRolls = hasAbilityDamage
         ? [{ text: "Roll damage", label: "Roll damage", parts: abilityDamage }, ...standalone]
         : standalone;
@@ -417,6 +479,17 @@ function portraitMarkdown(token) {
     if (/^https?:\/\/\S+$/i.test(text)) return "![](<" + text.replace(/[<>]/g, encodeURIComponent) + ">)";
     if (!/[\[\]\r\n]/.test(text)) return "![[" + text + "]]";
     return "";
+}
+
+function trackerRecord(record) {
+    if (!record) return null;
+    const { block, path } = record;
+    if (!isDungeon(block)) return block;
+
+    const portrait = scalar(block.token) || scalar(block.image) || scalar(block.art);
+    // The tracker accepts plain paths, wikilinks and web URLs for its token.
+    const markdownLink = /^!?\[[^\]]*\]\(<?([^<>]+?)>?\)$/.exec(portrait);
+    return { ...block, path, token: markdownLink?.[1] ?? portrait };
 }
 
 function creatureFacets(block) {
@@ -584,15 +657,21 @@ class StatblockView extends MarkdownRenderChild {
 
     async render() {
         const data = this.data;
+        const dungeon = isDungeon(data);
         const renderMarkdown = (text, el) =>
             MarkdownRenderer.render(this.plugin.app, text, el, this.sourcePath, this);
-        const block = this.containerEl.createEl("article", { cls: "pf2-statblock" });
+        const block = this.containerEl.createEl("article", { cls: dungeon ? "pf2-statblock pf2-statblock--dungeon" : "pf2-statblock" });
         this.block = block;
         const header = block.createEl("header", { cls: "pf2-statblock__header" });
         header.createSpan({ cls: "pf2-statblock__name", text: label(data.name) });
-        header.createSpan({ cls: "pf2-statblock__level", text: data.level });
+        const level = dungeon ? [label(data.rank), data.level && "Level " + data.level].filter(Boolean).join(" · ") : data.level;
+        if (level) header.createSpan({ cls: "pf2-statblock__level", text: level });
 
-        const allTraits = traits(data);
+        const allTraits = dungeon
+            ? [data.size, data.type, data.subtype, data.encounter_role].flatMap((value, index) =>
+                (Array.isArray(value) ? value : [value]).filter(scalar)
+                    .map(trait => ({ trait: scalar(trait), kind: index === 0 ? "size" : "trait" })))
+            : traits(data);
         if (/^Hazard\b/i.test(data.level) && data.hazard === "complex" && !allTraits.some(({ trait }) => key(trait) === "complex")) {
             allTraits.unshift({ trait: "Complex", kind: "trait" });
         }
@@ -606,7 +685,9 @@ class StatblockView extends MarkdownRenderChild {
             }
         }
 
-        const token = scalar(data.token ?? data.image ?? data.art);
+        const token = dungeon
+            ? scalar(data.token) || scalar(data.image) || scalar(data.art)
+            : scalar(data.token ?? data.image ?? data.art);
         const image = !/^Hazard\b/i.test(data.level) && token && portraitMarkdown(token);
         const body = block.createDiv({ cls: "pf2-statblock__body" });
         if (image) {
@@ -614,9 +695,12 @@ class StatblockView extends MarkdownRenderChild {
             pending.push(renderMarkdown(image, portrait).then(() => this.bindPortrait(portrait)));
         }
 
-        for (const [kind, rows] of Object.entries(makeRows(data))) {
+        for (const [kind, rows] of Object.entries(dungeon ? dungeonRows(data) : makeRows(data))) {
             if (!rows.length) continue;
             const section = body.createDiv({ cls: "pf2-statblock__section", attr: { "data-section": kind } });
+            if (dungeon && DUNGEON_GROUPS[kind]) {
+                section.createEl("h4", { cls: "pf2-statblock__group-title", text: DUNGEON_GROUPS[kind] });
+            }
             for (const row of rows) {
                 const el = section.createDiv({ cls: "pf2-statblock__row" });
                 pending.push(renderMarkdown(rowMarkdown(row), el).then(() => {
@@ -691,6 +775,7 @@ module.exports = class PF2eStatblocks extends Plugin {
         this.whenReady = new Promise(resolve => { this.resolveReady = resolve; });
 
         this.registerMarkdownCodeBlockProcessor("statblock", this.processBlock.bind(this));
+        this.app.workspace.trigger("parse-style-settings");
         this.registerEvent(this.app.metadataCache.on("changed", (file, text, cache) => {
             if (this.update(file, text, cache) && this.ready) this.notify();
         }));
@@ -711,11 +796,14 @@ module.exports = class PF2eStatblocks extends Plugin {
         // Expose the Fantasy Statblocks v4 methods the tracker uses.
         this.api = {
             render: (creature, container, display) => {
-                const match = this.lookupRecord(creature?.name ?? display);
+                const path = scalar(creature?.path);
+                const target = creature?.name ?? display;
+                const block = this.files.get(path)?.blocks.find(entry => key(entry.name) === key(target));
+                const match = block ? { path, block } : this.lookupRecord(target);
                 const name = display || creature?.name || match?.block.name;
                 const data = { ...creature, ...match?.block, name };
                 container.classList.add("pf2-statblock-combatant");
-                const view = new StatblockView(container, this, match?.path ?? "", normalize(data, {}, "Creature"));
+                const view = new StatblockView(container, this, match?.path ?? path, normalize(data, {}, "Creature"));
                 this.openViews.get(container)?.unload();
                 this.openViews.set(container, view);
                 view.load();
@@ -869,7 +957,7 @@ module.exports = class PF2eStatblocks extends Plugin {
         for (const source of blockSources(text)) {
             try {
                 const data = parseBlock(source);
-                if (isPF2(data, frontmatter) && (data.name || data.level || data.ac !== undefined ||
+                if ((isDungeon(data) || isPF2(data, frontmatter)) && (data.name || data.level || data.ac !== undefined ||
                     data.hp !== undefined || data.armorclass || data.attacks)) {
                     blocks.push(normalize(data, frontmatter, file.basename));
                 }
@@ -877,7 +965,8 @@ module.exports = class PF2eStatblocks extends Plugin {
                 // A malformed block reports its own error when opened.
             }
         }
-        if (!blocks.length && (frontmatter.statblock === true || frontmatter.statblock === "frontmatter") && isPF2(frontmatter)) {
+        if (!blocks.length && (frontmatter.statblock === true || frontmatter.statblock === "frontmatter") &&
+            (isDungeon(frontmatter) || isPF2(frontmatter))) {
             blocks.push(normalize(frontmatter, frontmatter, file.basename));
         }
         if (!blocks.length) {
@@ -894,35 +983,37 @@ module.exports = class PF2eStatblocks extends Plugin {
 
     bestiary() {
         const result = new Map();
-        for (const { blocks } of this.files.values()) {
+        for (const [path, { blocks }] of this.files) {
             for (const block of blocks) {
-                if (!result.has(block.name)) result.set(block.name, block);
+                if (!result.has(block.name)) result.set(block.name, trackerRecord({ block, path }));
             }
         }
         return result;
     }
 
     lookup(name, sourcePath = "") {
-        return this.lookupRecord(name, sourcePath)?.block ?? null;
+        return trackerRecord(this.lookupRecord(name, sourcePath));
     }
 
-    lookupRecord(name, sourcePath = "") {
+    lookupRecord(name, sourcePath = "", accepts = () => true) {
         const target = key(name);
         if (!target) return null;
         const wikiTarget = /^!?\[\[([^|\]]+)/.exec(scalar(name));
         const dest = (wikiTarget?.[1] ?? label(name)).split("#")[0];
         const linked = sourcePath && this.app.metadataCache.getFirstLinkpathDest(dest, sourcePath);
-        const matchRecord = record => record?.blocks.find(block => key(block.name) === target);
+        const matchRecord = record => record?.blocks.find(block => accepts(block) && key(block.name) === target);
         const linkedRecord = linked && this.files.get(linked.path);
         if (linkedRecord) {
-            return { path: linked.path, block: matchRecord(linkedRecord) || linkedRecord.blocks[0] };
+            const block = matchRecord(linkedRecord) || linkedRecord.blocks.find(accepts);
+            if (block) return { path: linked.path, block };
         }
         let alias;
         for (const [path, record] of this.files) {
             const block = matchRecord(record);
             if (block) return { path, block };
             if (!alias && record.aliases.some(value => key(value) === target)) {
-                alias = { path, block: record.blocks[0] };
+                const accepted = record.blocks.find(accepts);
+                if (accepted) alias = { path, block: accepted };
             }
         }
         return alias ?? null;
@@ -932,11 +1023,12 @@ module.exports = class PF2eStatblocks extends Plugin {
         try {
             const data = parseBlock(source);
             const frontmatter = this.app.metadataCache.getCache(ctx.sourcePath)?.frontmatter ?? {};
-            const isInline = isPF2(data, frontmatter);
+            const dungeon = isDungeon(data);
+            const isInline = dungeon || isPF2(data, frontmatter);
             const reference = data.monster ?? (data.creature ?? (data.name && Object.keys(data).length === 1 ? data.name : undefined));
-            const explicitOtherLayout = scalar(data.layout) && !PF2_LAYOUT.test(scalar(data.layout));
+            const explicitOtherLayout = scalar(data.layout) && !dungeon && !PF2_LAYOUT.test(scalar(data.layout));
             if (explicitOtherLayout || (!isInline && !reference)) {
-                el.createDiv({ cls: "pf2-statblock-error", text: "This statblock needs a Pathfinder 2e layout or a PF2e creature reference." });
+                el.createDiv({ cls: "pf2-statblock-error", text: "This statblock needs a Pathfinder 2e layout, Basic Dungeon Layout, or a bestiary reference." });
                 return;
             }
 
@@ -945,7 +1037,8 @@ module.exports = class PF2eStatblocks extends Plugin {
             if (reference) {
                 await this.whenReady;
                 if (this.stopped) return;
-                const match = this.lookupRecord(reference, ctx.sourcePath);
+                const match = this.lookupRecord(reference, ctx.sourcePath,
+                    block => !data.layout || dungeon === isDungeon(block));
                 if (!match) throw new Error("Could not find " + label(reference));
                 const base = match.block;
                 renderPath = match.path;

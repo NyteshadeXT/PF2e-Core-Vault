@@ -1,6 +1,42 @@
+/* @settings
+name: PF2e Bestiary Blocks
+id: pf2e-bestiary-blocks
+settings:
+  - id: pf2-bestiary-follow-theme
+    title: Follow active theme
+    description: Use the active theme’s colors and fonts. With ITS Theme, this also uses its statblock styling when enabled.
+    type: class-toggle
+    default: false
+  - id: pf2-bestiary-text-size
+    title: Text size
+    type: variable-number-slider
+    default: 0.94
+    min: 0.75
+    max: 1.5
+    step: 0.01
+    format: rem
+  - id: pf2-bestiary-card-width
+    title: Maximum card width
+    type: variable-number-slider
+    default: 48
+    min: 24
+    max: 72
+    step: 1
+    format: rem
+  - id: pf2-bestiary-hide-portraits
+    title: Hide portraits
+    type: class-toggle
+    default: false
+  - id: pf2-bestiary-hide-sources
+    title: Hide source credits
+    type: class-toggle
+    default: false
+*/
+
 .pf2-statblock {
     --pf2-surface: #fffdf7;
     --pf2-ink: #211e1a;
+    --pf2-heading-ink: var(--pf2-ink);
     --pf2-rule: #383127;
     --pf2-trait-border: #c8a767;
     --pf2-trait-bg: #651f16;
@@ -12,9 +48,9 @@
     --pf2-link: #305044;
     --pf2-font: var(--font-interface, system-ui, sans-serif);
     --pf2-heading-font: "Arial Narrow", "Roboto Condensed", var(--pf2-font);
-    --pf2-font-size: 0.94rem;
+    --pf2-font-size: var(--pf2-bestiary-text-size, 0.94rem);
     --pf2-line-height: 1.32;
-    --pf2-width: 48rem;
+    --pf2-width: var(--pf2-bestiary-card-width, 48rem);
     --pf2-padding: 0.8rem 1rem;
     --pf2-portrait-display: block;
     --pf2-portrait-width: 23cqi;
@@ -39,12 +75,28 @@
     overflow-wrap: break-word;
 }
 
+.pf2-bestiary-follow-theme .pf2-statblock {
+    --pf2-surface: var(--statblock-background-color, var(--background-primary, #fffdf7));
+    --pf2-ink: var(--statblock-font-color, var(--text-normal, #211e1a));
+    --pf2-heading-ink: var(--statblock-heading-font-color, var(--pf2-ink));
+    --pf2-rule: var(--statblock-rule-color, var(--background-modifier-border, #383127));
+    --pf2-link: var(--link-color, var(--pf2-ink));
+    --pf2-font: var(--statblock-content-font, var(--font-text, system-ui, sans-serif));
+    --pf2-heading-font: var(--statblock-heading-font, var(--h1-font, var(--pf2-font)));
+    --pf2-roll-result-accent: var(--interactive-accent, #9b6717);
+    --pf2-roll-result-bg: var(--background-secondary, var(--pf2-surface));
+}
+
+.pf2-bestiary-hide-portraits .pf2-statblock { --pf2-portrait-display: none; }
+.pf2-bestiary-hide-sources .pf2-statblock { --pf2-source-display: none; }
+
 .pf2-statblock .pf2-statblock__header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 0.45rem;
     border-block-end: 1px solid var(--pf2-rule);
+    color: var(--pf2-heading-ink);
     font-family: var(--pf2-heading-font);
     font-size: 1.18em;
     font-weight: 800;
@@ -219,4 +271,12 @@
 .pf2-statblock button.pf2-statblock__ability-roll {
     margin-inline-start: var(--pf2-hanging-indent);
     padding: 0.16em 0.3em;
+}
+
+.pf2-statblock--dungeon .pf2-statblock__group-title {
+    margin: 0 0 0.2em;
+    font-family: var(--pf2-heading-font);
+    font-size: 1em;
+    font-weight: 800;
+    color: var(--pf2-heading-ink);
 }

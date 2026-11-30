@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-Campaign/Age of Worms/A Gathering of Winds.md",
+                "file": "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "A Gathering of Winds"
+              "title": "ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9)"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-Rules/Bestiaries/Homebrew/R/relief-golom.md",
-                "mode": "preview",
+                "file": "2-Party/Shattering/Xevious.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "relief-golom"
+              "title": "Xevious"
             }
           },
           {
@@ -173,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3-Rules/Bestiaries/Homebrew/R/relief-golom.md",
+                "file": "2-Party/Shattering/Xevious.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,22 +191,35 @@
               "icon": "skull",
               "title": "PF2e Bestiary"
             }
-          }
-        ],
-        "currentTab": 3
-      },
-      {
-        "id": "3aa24351698a53b5",
-        "type": "tabs",
-        "children": [
+          },
           {
-            "id": "5d111703476dfe28",
+            "id": "c6849928513a443a",
             "type": "leaf",
             "state": {
               "type": "pf2e-initiative-tracker-view",
               "state": {},
               "icon": "initiative-tracker",
               "title": "PF2e Initiative Tracker"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "353f5033d280c147",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3752f9a0fb5d5bb",
+            "type": "leaf",
+            "state": {
+              "type": "pf2e-initiative-tracker-creature-view",
+              "state": {
+                "creatureId": "player-note:2-Party/Shattering/Jaina.md",
+                "creatureName": "Jaina"
+              },
+              "icon": "initiative-tracker-creature-view",
+              "title": "Combatant"
             }
           }
         ]
@@ -244,9 +257,15 @@
   },
   "active": "1bfdb293577e8084",
   "lastOpenFiles": [
+    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
+    "2-Party/Shattering/Xevious.md",
+    "2-Party/Age of Worms/Age of Worms Party Dashboard.md",
+    "2-Party/Shattering/The Shattering Dashboard.md",
+    "4-Campaign/Age of Worms/A Gathering of Winds.md",
+    "2-Party/Shattering/Jaina.md",
+    "3-Rules/Bestiaries/Homebrew/R/relief-golom.md",
     "3-Rules/Bestiaries/Homebrew/S/salamander-noble.md",
     "3-Rules/Bestiaries/Homebrew/S/shard-slave.md",
-    "4-Campaign/Age of Worms/A Gathering of Winds.md",
     "3-Rules/Bestiaries/Homebrew/O/oculus-demon.md",
     "3-Rules/Bestiaries/Homebrew/O/otyugh-elite.md",
     "3-Rules/Bestiaries/Homebrew/G/ghoul-true.md",
@@ -260,21 +279,15 @@
     "3-Rules/Hazards/T/toppling-furniture-botd.md",
     "3-Rules/Hazards/A/abyss-warped-trees-qff2.md",
     "3-Rules/Character Building/Equipment/M/missive-mint.md",
-    "2-Party/Shattering/Jaina.md",
     "5-World/NPCs/Springrun/Iven Rusk.md",
     "zz-Attachments/salamander.png",
     "3-Rules/Bestiaries/Homebrew/W/wind-warrior-advanced.md",
     "2-Party/Shattering/Tubs.md",
-    "4-Campaign/The Shattering/ACT II - DUNGEONS, CLAIMS & CONSEQUENCES (Lv 7–9).md",
-    "2-Party/Shattering/Xevious.md",
     "2-Party/Shattering/Skarr.md",
-    "3-Rules/Bestiaries/NPC Core/C/Captain Of The Guard-Weak.md",
     "zz-Attachments/xevious.png",
     "zz-Attachments/jaina.png",
     "zz-Attachments/skarr.jpg",
     "zz-Attachments/tubs.jpg",
-    "3-Rules/Bestiaries/Bestiary 1/A/Aasimar Redeemer.md",
-    "2-Party/Age of Worms/Gornak.md",
     "zz-Attachments/Assets/CreaturePlaceholder.png",
     "zz-Attachments/image-5.png",
     "zz-Attachments/image-4.png",
